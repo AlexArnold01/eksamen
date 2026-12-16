@@ -25,7 +25,7 @@ class HelloworldApplicationTests {
 	void rootReturnsHelloWorld() throws Exception {
 		mockMvc.perform(get("/"))
 			.andExpect(status().isOk())
-			.andExpect(content().string("Hello World!"));
+			.andExpect(content().string("Hello World Again!"));
 	}
 
 }
